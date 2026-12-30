@@ -1,0 +1,35 @@
+# ---------- Python (backend) ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Node (frontend) ----------
+# frontend/.gitignore covers the Vite specifics; these are a safety net
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# ---------- Environment / secrets ----------
+.env
+.env.*
+!.env.example
+*.local
+
+# ---------- Logs ----------
+logs/
+*.log
+npm-debug.log*
+
+# ---------- Editors / OS ----------
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
